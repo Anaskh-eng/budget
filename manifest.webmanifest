@@ -1,0 +1,22 @@
+{
+  "name": "Budget tracker",
+  "short_name": "Budget",
+  "description": "Track income, expenses and savings on your phone.",
+  "id": "./",
+  "start_url": "./?quick=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121715",
+  "theme_color": "#1d7656",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Add expense", "short_name": "Expense", "url": "./?quick=1&type=Expenses", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Add income", "short_name": "Income", "url": "./?quick=1&type=Income", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Dashboard", "short_name": "Dashboard", "url": "./#dashboard", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
